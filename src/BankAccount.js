@@ -9,7 +9,6 @@ class BankAccount extends React.Component
             accountName: 'madhu',
             IFSC: 'SBIN000078',
             city: 'Bangalore',
-            PIN: 51004
         }
       this.handleChange = this.handleChange.bind(this);
     }
